@@ -21,7 +21,7 @@
 *   **Instrutora de Power BI | Oficina do Amanhã & Uditech** *(Fev. de 2026 - Mar. de 2026)*
     <br>Ministrei um curso focado na construção de <i>dashboards</i> e análise de dados no Centro Profissionalizante de Tecnologia Avançada (Uditech), através da Oficina do Amanhã. O treinamento capacitou os alunos a transformarem dados brutos em decisões visuais estratégicas.
 
-### Tecnologias
+## Tecnologias
 
 **Dados, Automação & BI:** <br>
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
